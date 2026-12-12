@@ -8,16 +8,14 @@ HASW is a Node.js CLI for spec-driven development. Project routes point to the r
 
 ## Install
 
-Use Node.js 24 or later. Build a package from this checkout and install it locally.
+Use Node.js 24 or later. Install HASW from npm.
 
 ```sh
-npm install
-npm pack
-npm install -g ./human-ai-spec-workflow-0.5.2.tgz
+npm install -g human-ai-spec-workflow
 hasw --version
 ```
 
-`npm pack` builds the CLI. For local development, use `npm run build` and run `node dist/cli.js` directly.
+To build from source or install a local tarball, follow the [contributor guide](CONTRIBUTING.md#packaging).
 
 ## Try one change
 

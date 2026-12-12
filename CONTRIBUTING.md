@@ -18,4 +18,4 @@ npm test
 npm pack
 ```
 
-Install the resulting tarball locally and try `hasw --version` and `hasw init` in a temporary project. Check the package contents before attaching it to a GitHub release or publishing it through the authorized npm account. [npm publishing guide](https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/)
+Run `npm install -g ./human-ai-spec-workflow-<version>.tgz` with the tarball printed by `npm pack`. Try `hasw --version` and `hasw init` in a temporary project. Check the package contents before attaching it to a GitHub release or publishing it through the authorized npm account. [npm publishing guide](https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/)
