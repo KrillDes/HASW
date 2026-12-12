@@ -1,0 +1,10 @@
+/dist/
+/node_modules/
+/.isw.lock
+/.isw-journal.json
+/.isw-recover-*.lock
+/.isw-read-*.lock
+/openspec/changes/archive/.openspec-archive.lock
+/*.tgz
+/benchmarks/door-handoff/runs/
+/benchmarks/python-outbox/runs/

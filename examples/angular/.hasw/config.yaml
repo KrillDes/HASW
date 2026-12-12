@@ -1,0 +1,9 @@
+version: 1
+routes:
+  filter-field:
+    title: Product filter field
+    rules: docs/catalog.md#filter-events
+    architecture: docs/catalog.md#architecture
+    entry: src/app/filter-field.component.ts
+    check: src/app/filter-field.component.spec.ts
+    command: ng test --include src/app/filter-field.component.spec.ts

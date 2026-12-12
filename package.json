@@ -1,0 +1,30 @@
+{
+  "name": "human-ai-spec-workflow",
+  "version": "0.5.2",
+  "description": "Human-AI Spec Workflow with linked human and technical specifications, indexed change records, and recoverable archives.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KrillDes/HASW.git"
+  },
+  "bugs": { "url": "https://github.com/KrillDes/HASW/issues" },
+  "homepage": "https://github.com/KrillDes/HASW#readme",
+  "type": "module",
+  "bin": {
+    "hasw": "./dist/cli.js",
+    "isw": "./dist/cli.js"
+  },
+  "keywords": ["hasw", "specifications", "spec-driven-development", "workflow", "cli"],
+  "files": ["dist", "docs", "examples", "CONTRIBUTING.md"],
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node --test test/workflow.test.mjs",
+    "prepack": "node scripts/build.mjs"
+  }
+}

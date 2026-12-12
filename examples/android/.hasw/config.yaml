@@ -1,0 +1,10 @@
+version: 1
+routes:
+  basket-total:
+    title: Basket total
+    rules: docs/basket.md#money
+    hspec: docs/hspec/basket.md#basket-total-policy
+    architecture: docs/basket.md#architecture
+    entry: app/src/main/java/example/BasketTotal.kt
+    check: app/src/test/java/example/BasketTotalTest.kt
+    command: ./gradlew :app:testDebugUnitTest --tests example.BasketTotalTest
