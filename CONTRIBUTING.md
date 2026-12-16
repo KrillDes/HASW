@@ -1,6 +1,6 @@
 # Contributing to HASW
 
-Use Node.js 24 or later. Run these commands from the repository root.
+Use Node.js 22.20.0 or later in the 22.x series, or Node.js 24 or later. Run these commands from the repository root.
 
 ```sh
 npm install

@@ -1,6 +1,6 @@
 {
   "name": "human-ai-spec-workflow",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Human-AI Spec Workflow with linked human and technical specifications, indexed change records, and recoverable archives.",
   "license": "MIT",
   "repository": {
@@ -17,7 +17,7 @@
   "keywords": ["hasw", "specifications", "spec-driven-development", "workflow", "cli"],
   "files": ["dist", "docs", "examples", "CONTRIBUTING.md"],
   "engines": {
-    "node": ">=24"
+    "node": "^22.20.0 || >=24"
   },
   "dependencies": {
     "yaml": "^2.9.1"

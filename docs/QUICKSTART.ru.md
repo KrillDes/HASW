@@ -4,7 +4,7 @@ HASW хранит карточки задач и спецификации в Git
 
 ## Установка
 
-Нужен Node.js 24 или новее. Установите HASW из npm:
+Нужен Node.js 22.x начиная с 22.20.0 или Node.js 24 и новее. Установите HASW из npm.
 
 ```sh
 npm install -g human-ai-spec-workflow
